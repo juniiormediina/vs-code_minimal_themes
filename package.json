@@ -1,0 +1,115 @@
+{
+  "name": "vs-code-minimal-themes",
+  "displayName": "VS Code Minimal Themes",
+  "publisher": "juniiormediina",
+  "description": "Pack de 4 temas oscuros minimalistas (Noir, Ocean, Aurora, Photo) con diferencias claras y cursor delgado/animación suave.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": ">=1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juniiormediina/vs-code_minimal_themes"
+  },
+  "keywords": [
+    "dark",
+    "minimal",
+    "frontend",
+    "react",
+    "flutter",
+    "angular",
+    "json",
+    "xml",
+    "themes",
+    "theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "VS Minimal Noir",
+        "uiTheme": "vs-dark",
+        "path": "./themes/VS-minimal-noir.json"
+      },
+      {
+        "label": "VS Minimal Ocean",
+        "uiTheme": "vs-dark",
+        "path": "./themes/VS-minimal-ocean.json"
+      },
+      {
+        "label": "VS Minimal Aurora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/VS-minimal-aurora.json"
+      },
+      {
+        "label": "VS Minimal Photo",
+        "uiTheme": "vs-dark",
+        "path": "./themes/VS-minimal-photo.json"
+      }
+    ],
+"configurationDefaults": {
+  "workbench.colorTheme": "VS Minimal Noir",
+
+  "editor.fontFamily": "JetBrains Mono, Fira Code, Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontSize": 13,
+  "editor.fontLigatures": true,
+
+  "editor.cursorStyle": "line-thin",
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.rulers": [
+    120
+  ],
+  "editor.renderControlCharacters": false,
+
+  "editor.scrollbar.vertical": "hidden",
+  "editor.wordWrap": "on",
+  "editor.tabSize": 2,
+
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": false,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+
+  "explorer.compactFolders": false,
+
+  "editor.inlineSuggest.enabled": true,
+  "editor.linkedEditing": true,
+
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.rulers": [
+      80
+    ],
+    "editor.selectionHighlight": false,
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  },
+
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact",
+    "javascriptreact": "javascriptreact",
+    "html": "html",
+    "css": "css"
+  },
+
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 500,
+  "files.insertFinalNewline": true,
+
+  "prettier.semi": true,
+  "prettier.singleQuote": true,
+  "prettier.printWidth": 120
+    }
+  }
+}
